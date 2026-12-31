@@ -98,7 +98,7 @@ function maakVenster() {
    en gebeurt er ook niets vervelends — de lus wacht gewoon.
    ============================================================================ */
 
-const API = 'https://portfolio-piramide-api-production.up.railway.app';
+const API = 'https://api.coinpower.nl';   // 31-12-2026 via Cloudflare (oud: portfolio-piramide-api-production.up.railway.app, blijft live voor oude installs)
 const OPHAAL_MS = 45000;
 
 let token = null;           // laatst gemelde inlogtoken uit de webapp
